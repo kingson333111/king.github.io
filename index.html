@@ -1,0 +1,1884 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a1f44">
+  <meta name="description"
+    content="TrueCare Newday Center supports pregnant teens and young mothers in Nairobi with shelter, education, and healthcare.">
+  <meta name="keywords" content="TrueCare, teen mothers, Nairobi, support, non-profit, Kabiria">
+  <meta name="author" content="TrueCare Newday Center">
+  <!-- Open Graph -->
+  <meta property="og:title" content="TrueCare Newday Center">
+  <meta property="og:description" content="Hope & strength for young mothers.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.truecarenewday.org">
+  <meta property="og:image" content="Images/og-home.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    /* === PROFESSIONAL DEEP BLUE & CORAL THEME === */
+    :root {
+      --primary: #0a1f44;
+      /* deep navy */
+      --primary-dark: #05102b;
+      /* darker navy */
+      --primary-soft: #eef2fa;
+      /* very light blue-tinted white */
+      --accent: #ff6f61;
+      /* vibrant coral */
+      --accent-light: #ffb4a5;
+      /* soft coral */
+      --accent-dark: #d64d3a;
+      /* deeper coral for hover */
+      --light-bg: #f8fafd;
+      /* off-white */
+      --gray-light: #e9ecef;
+      --text-dark: #0a1f44;
+      /* dark navy for text */
+      --text-muted: #4a5568;
+      --footer-bg: #05102b;
+      /* darker navy footer */
+      --footer-text: #f0f4fa;
+      --shadow-sm: 0 4px 12px rgba(10, 31, 68, 0.1);
+      --shadow-hover: 0 20px 30px rgba(10, 31, 68, 0.15);
+      --transition: all 0.3s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--text-dark);
+      background-color: #ffffff;
+      line-height: 1.7;
+      padding-top: 100px;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    /* ===== TYPOGRAPHY ===== */
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+    }
+
+    .section-title {
+      font-size: 2.8rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+      position: relative;
+      padding-bottom: 20px;
+      text-align: center;
+    }
+
+    .section-title:after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100px;
+      height: 5px;
+      background: linear-gradient(90deg, var(--accent) 0%, var(--accent-light) 100%);
+      border-radius: 10px;
+    }
+
+    /* ===== NAVBAR – DEEP NAVY ===== */
+    .navbar {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%) !important;
+      box-shadow: 0 4px 20px var(--shadow-sm);
+      padding: 15px 0;
+      backdrop-filter: blur(10px);
+    }
+
+    .navbar-logo {
+      height: 70px;
+      width: 70px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      transition: var(--transition);
+    }
+
+    .navbar-brand:hover .navbar-logo {
+      transform: scale(1.05) rotate(2deg);
+      border-color: white;
+    }
+
+    .navbar-brand .brand-text {
+      font-weight: 700;
+      color: white;
+      margin-left: 15px;
+      font-size: 1.5rem;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+      background: linear-gradient(135deg, #ffffff 0%, var(--accent-light) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .navbar-nav .nav-link {
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.9) !important;
+      margin: 0 10px;
+      padding: 8px 0 !important;
+      border-bottom: 3px solid transparent;
+      transition: var(--transition);
+    }
+
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link.active {
+      border-bottom-color: var(--accent);
+      color: white !important;
+      transform: translateY(-1px);
+    }
+
+    .btn-donate-nav {
+      background: var(--accent);
+      border: none;
+      padding: 10px 28px;
+      border-radius: 50px;
+      font-weight: 600;
+      box-shadow: 0 8px 16px rgba(255, 111, 97, 0.3);
+      transition: var(--transition);
+      color: white !important;
+    }
+
+    .btn-donate-nav:hover {
+      background: var(--accent-dark);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px rgba(255, 111, 97, 0.4);
+    }
+
+    .flag-emoji {
+      background: rgba(255, 255, 255, 0.25);
+      padding: 6px 14px;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: white;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .dropdown-menu {
+      background: var(--primary-dark);
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      margin-top: 10px;
+      padding: 10px;
+    }
+
+    .dropdown-item {
+      color: rgba(255, 255, 255, 0.9);
+      border-radius: 10px;
+      padding: 8px 20px;
+      transition: var(--transition);
+    }
+
+    .dropdown-item:hover {
+      background: var(--accent);
+      color: white;
+      transform: translateX(5px);
+    }
+
+    /* ===== SIDEBAR (mobile) ===== */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: -340px;
+      width: 320px;
+      height: 100vh;
+      background: white;
+      box-shadow: 10px 0 30px rgba(0, 0, 0, 0.15);
+      z-index: 1200;
+      transition: left 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+      overflow-y: auto;
+      padding: 30px 20px;
+      border-radius: 0 30px 30px 0;
+    }
+
+    .sidebar.active {
+      left: 0;
+    }
+
+    .sidebar-close {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: var(--primary-soft);
+      border: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      font-size: 1.5rem;
+      color: var(--primary);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+
+    .sidebar-close:hover {
+      background: var(--accent);
+      color: white;
+      transform: rotate(90deg);
+    }
+
+    .sidebar-header h3 {
+      color: var(--primary);
+      font-weight: 700;
+      margin-bottom: 30px;
+      padding-bottom: 15px;
+      border-bottom: 3px solid var(--accent);
+    }
+
+    .sidebar-section-title {
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 15px;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-transform: uppercase;
+    }
+
+    .sidebar-menu {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .sidebar-menu li {
+      margin-bottom: 6px;
+    }
+
+    .sidebar-link {
+      text-decoration: none;
+      color: var(--text-dark);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 12px 18px;
+      border-radius: 50px;
+      transition: var(--transition);
+      font-weight: 500;
+    }
+
+    .sidebar-link:hover {
+      background: var(--primary-soft);
+      color: var(--accent);
+      padding-left: 25px;
+    }
+
+    .sidebar-link i {
+      color: var(--accent);
+      width: 24px;
+      font-size: 1.3rem;
+    }
+
+    .sidebar-toggle {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: white;
+      border: none;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      font-size: 2.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 25px var(--shadow-sm);
+      z-index: 1050;
+      border: 3px solid var(--accent);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .sidebar-toggle:hover {
+      background: var(--accent);
+      color: var(--primary-dark);
+      transform: scale(1.1) rotate(5deg);
+    }
+
+    @media (min-width: 992px) {
+      .sidebar-toggle {
+        display: none;
+      }
+    }
+
+    /* ===== PAGE HEADER – with fading background image ===== */
+    .page-header {
+      background: linear-gradient(135deg, rgba(10, 31, 68, 0.85) 0%, rgba(5, 16, 43, 0.85) 100%),
+        url(Images/PERFECT\ Picture\ in\ Intro\ Of\ Mum\ And\ Miss\ Africa\ with\ the\ Visitors.jpg) center/cover no-repeat fixed;
+      color: white;
+      padding: 80px 0;
+      margin-bottom: 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .page-header::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: inherit;
+      background-attachment: fixed;
+      z-index: -1;
+      animation: bgZoom 20s infinite alternate ease-in-out;
+    }
+
+    @keyframes bgZoom {
+      0% {
+        transform: scale(1);
+      }
+
+      100% {
+        transform: scale(1.05);
+      }
+    }
+
+    .page-header h1 {
+      color: white;
+      font-size: 3.5rem;
+      font-weight: 800;
+      margin-bottom: 15px;
+      animation: fadeInUp 0.8s ease;
+    }
+
+    .page-header .lead {
+      font-size: 1.3rem;
+      opacity: 0.95;
+      animation: fadeInUp 1s ease;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .page-header .breadcrumb {
+      background: transparent;
+      padding: 0;
+      margin: 0;
+      animation: fadeInUp 0.6s ease;
+    }
+
+    .page-header .breadcrumb-item,
+    .page-header .breadcrumb-item a {
+      color: rgba(255, 255, 255, 0.8);
+      text-decoration: none;
+    }
+
+    .page-header .breadcrumb-item.active {
+      color: #ffffff;
+    }
+
+    .page-header .breadcrumb-item a:hover {
+      color: var(--accent-light);
+    }
+
+    /* ===== HERO SECTION ===== */
+    .hero {
+      padding: 60px 0 80px;
+      background: linear-gradient(145deg, #f8fafd 0%, #ffffff 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -20%;
+      left: -10%;
+      width: 60%;
+      height: 140%;
+      background: radial-gradient(circle, var(--accent-light) 0%, transparent 70%);
+      opacity: 0.2;
+      z-index: 0;
+    }
+
+    .hero-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-content h1 {
+      font-size: 56px;
+      line-height: 1.2;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 20px;
+    }
+
+    .hero-content h1 span {
+      color: var(--accent);
+      position: relative;
+    }
+
+    .hero-content h1 span::after {
+      content: '';
+      position: absolute;
+      bottom: 5px;
+      left: 0;
+      width: 100%;
+      height: 10px;
+      background: var(--accent-light);
+      z-index: -1;
+    }
+
+    .hero-subheadline {
+      font-size: 20px;
+      color: var(--text-muted);
+      margin-bottom: 35px;
+      font-weight: 400;
+    }
+
+    .hero-cta {
+      display: inline-block;
+      background: var(--accent);
+      color: white;
+      padding: 16px 45px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 18px;
+      transition: 0.3s;
+      box-shadow: 0 10px 20px rgba(255, 111, 97, 0.3);
+      border: 1px solid var(--accent);
+    }
+
+    .hero-cta:hover {
+      background: var(--accent-dark);
+      color: white;
+      border-color: var(--accent-dark);
+    }
+
+    .hero-image {
+      border-radius: 30px;
+      overflow: hidden;
+      box-shadow: 0 30px 45px var(--shadow-sm);
+      border: 4px solid var(--accent-light);
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: 0.5s;
+    }
+
+    .hero-image:hover img {
+      transform: scale(1.05);
+    }
+
+    /* ===== CARDS, PILLARS, IMPACT ===== */
+    .why-section,
+    .impact-section,
+    .programs-section,
+    .involved-section {
+      padding: 80px 0;
+    }
+
+    .problem-solution,
+    .pillars,
+    .impact-grid,
+    .testimonials,
+    .programs-grid,
+    .action-grid {
+      display: grid;
+      gap: 30px;
+    }
+
+    .problem-solution {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .pillars,
+    .programs-grid,
+    .action-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    @media (max-width:992px) {
+
+      .pillars,
+      .programs-grid,
+      .action-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width:768px) {
+
+      .pillars,
+      .programs-grid,
+      .action-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .problem-box,
+    .solution-box {
+      padding: 40px;
+      border-radius: 24px;
+      background: white;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--accent-light);
+    }
+
+    .problem-box {
+      border-left: 8px solid var(--accent);
+    }
+
+    .solution-box {
+      border-left: 8px solid var(--primary);
+    }
+
+    .pillar-item {
+      text-align: center;
+      padding: 35px 20px;
+      border-radius: 40px 20px 40px 20px;
+      background: white;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--accent-light);
+      transition: 0.3s;
+    }
+
+    .pillar-item:hover {
+      transform: translateY(-10px);
+      background: var(--primary-soft);
+    }
+
+    .pillar-icon {
+      width: 80px;
+      height: 80px;
+      background: var(--primary-soft);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      color: var(--accent);
+      font-size: 38px;
+      border: 3px solid var(--accent);
+    }
+
+    /* Impact section – deep navy with coral accents */
+    .impact-section {
+      background: linear-gradient(145deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: white;
+    }
+
+    .impact-section .section-title {
+      color: white;
+    }
+
+    .impact-section .section-title::after {
+      background: var(--accent);
+    }
+
+    .impact-grid {
+      grid-template-columns: repeat(3, 1fr);
+      text-align: center;
+    }
+
+    .impact-number {
+      font-size: 70px;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 10px;
+      text-shadow: 0 0 15px var(--accent-light);
+    }
+
+    .impact-label {
+      font-size: 18px;
+      opacity: 0.95;
+    }
+
+    .testimonials {
+      grid-template-columns: repeat(2, 1fr);
+      margin-top: 70px;
+    }
+
+    .testimonial-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      padding: 30px;
+      border-radius: 30px;
+      border: 1px solid rgba(255, 111, 97, 0.3);
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .author-image {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid var(--accent);
+    }
+
+    .author-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    /* leadership section */
+    .leaders-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+      max-width: 900px;
+      margin: 40px auto 0;
+    }
+
+    .leader-card {
+      background: white;
+      border-radius: 30px;
+      padding: 35px 25px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--accent-light);
+      transition: var(--transition);
+    }
+
+    .leader-card:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--accent);
+    }
+
+    .leader-img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin: 0 auto 20px;
+      overflow: hidden;
+      border: 4px solid var(--accent);
+    }
+
+    .leader-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .leader-name {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .leader-title {
+      color: var(--accent);
+      font-weight: 600;
+      margin: 8px 0 15px;
+    }
+
+    /* ===== NEW STORY SECTION – with hovering container ===== */
+    .story-section {
+      padding: 80px 0;
+      background: var(--primary-soft);
+    }
+
+    .story-container {
+      background: white;
+      border-radius: 40px;
+      padding: 50px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      border: 1px solid var(--accent-light);
+    }
+
+    .story-container:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--accent);
+    }
+
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    @media (max-width: 768px) {
+      .story-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .story-container {
+        padding: 30px;
+      }
+    }
+
+    .story-content h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: var(--primary);
+    }
+
+    .story-content p {
+      margin-bottom: 20px;
+      color: var(--text-muted);
+      font-size: 1.1rem;
+    }
+
+    .story-content .lead {
+      font-size: 1.3rem;
+      font-weight: 500;
+      color: var(--primary);
+      margin-bottom: 25px;
+    }
+
+    .story-image {
+      border-radius: 30px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 4px solid var(--accent-light);
+      transition: var(--transition);
+    }
+
+    .story-image:hover {
+      box-shadow: var(--shadow-hover);
+      border-color: var(--accent);
+    }
+
+    .story-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: var(--transition);
+    }
+
+    .story-image:hover img {
+      transform: scale(1.03);
+    }
+
+    .milestone-timeline {
+      margin-top: 40px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: space-between;
+    }
+
+    .milestone-item {
+      flex: 1 1 150px;
+      background: var(--primary-soft);
+      border-radius: 20px;
+      padding: 20px 15px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--accent-light);
+      transition: var(--transition);
+    }
+
+    .milestone-item:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--accent);
+      background: white;
+    }
+
+    .milestone-year {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .milestone-desc {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    /* program cards */
+    .program-card {
+      background: white;
+      border-radius: 30px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--accent-light);
+      transition: 0.3s;
+    }
+
+    .program-card:hover {
+      transform: translateY(-12px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .program-image {
+      height: 200px;
+      background: var(--primary-soft);
+      overflow: hidden;
+    }
+
+    .program-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: 0.5s;
+    }
+
+    .program-card:hover .program-image img {
+      transform: scale(1.1);
+    }
+
+    .program-content {
+      padding: 30px;
+      background: white;
+    }
+
+    .program-content h3 {
+      font-size: 24px;
+      margin-bottom: 15px;
+      color: var(--primary);
+    }
+
+    .program-link {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 2px;
+    }
+
+    /* action cards */
+    .action-card {
+      text-align: center;
+      padding: 45px 25px;
+      border-radius: 50px 20px 50px 20px;
+      background: white;
+      border: 2px solid var(--accent-light);
+      transition: 0.3s;
+    }
+
+    .action-card:hover {
+      background: var(--primary-soft);
+      transform: scale(1.02);
+    }
+
+    .action-icon {
+      width: 85px;
+      height: 85px;
+      background: var(--primary-soft);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      color: var(--accent);
+      font-size: 40px;
+      border: 3px solid var(--accent);
+    }
+
+    .newsletter-box {
+      max-width: 550px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 45px 35px;
+      background: var(--primary-soft);
+      border-radius: 70px 20px 70px 20px;
+      color: var(--text-dark);
+      border: 2px solid var(--accent);
+    }
+
+    .newsletter-form {
+      display: flex;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .newsletter-input {
+      flex: 1;
+      padding: 16px 20px;
+      border: none;
+      border-radius: 60px;
+      font-size: 16px;
+      background: white;
+    }
+
+    .newsletter-button {
+      padding: 16px 35px;
+      background: var(--accent);
+      color: white;
+      border: none;
+      border-radius: 60px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .newsletter-button:hover {
+      background: var(--accent-dark);
+      transform: translateY(-3px);
+    }
+
+    /* blog cards */
+    .blog-card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--accent-light);
+    }
+
+    .blog-image {
+      height: 200px;
+      background: var(--primary-soft);
+      overflow: hidden;
+    }
+
+    .blog-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .blog-content {
+      padding: 25px;
+    }
+
+    .blog-date {
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    /* event cards */
+    .event-card {
+      background: var(--primary-soft);
+      border-radius: 20px;
+      padding: 25px;
+      margin-bottom: 20px;
+      border-left: 8px solid var(--accent);
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    .event-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .event-date-badge {
+      background: var(--accent);
+      color: white;
+      padding: 5px 15px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: inline-block;
+    }
+
+    .event-time {
+      color: var(--primary);
+      font-weight: 600;
+      margin-left: 10px;
+    }
+
+    .event-title {
+      margin: 15px 0 10px;
+      color: var(--primary);
+    }
+
+    .event-description {
+      color: var(--text-muted);
+    }
+
+    /* ===== PARTNERS SECTION ===== */
+    .partners-section {
+      padding: 60px 0;
+      background: white;
+    }
+
+    .partners-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 30px;
+      align-items: center;
+      justify-items: center;
+      margin-top: 40px;
+    }
+
+    .partner-item {
+      background: white;
+      padding: 20px 15px;
+      border-radius: 20px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      border: 1px solid var(--accent-light);
+      width: 100%;
+      max-width: 200px;
+      text-align: center;
+    }
+
+    .partner-item:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--accent);
+    }
+
+    .partner-item img {
+      max-width: 100%;
+      height: auto;
+      max-height: 80px;
+      filter: grayscale(0.3);
+      opacity: 0.8;
+      transition: var(--transition);
+    }
+
+    .partner-item:hover img {
+      filter: grayscale(0);
+      opacity: 1;
+    }
+
+    /* ===== FOOTER – dark navy ===== */
+    footer {
+      background: var(--footer-bg);
+      color: var(--footer-text);
+      padding: 4rem 0 2rem;
+      position: relative;
+    }
+
+    footer::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, var(--accent) 0%, var(--accent-light) 100%);
+    }
+
+    footer h5 {
+      color: white;
+      font-weight: 700;
+      margin-bottom: 2rem;
+      font-size: 1.3rem;
+      border-left: 5px solid var(--accent);
+      padding-left: 20px;
+    }
+
+    footer a {
+      color: var(--footer-text);
+      text-decoration: none;
+      transition: var(--transition);
+      display: inline-block;
+      padding: 3px 0;
+    }
+
+    footer a:hover {
+      color: var(--accent-light);
+      transform: translateX(5px);
+    }
+
+    .footer-links ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .footer-links li {
+      margin-bottom: 12px;
+    }
+
+    .social-handles {
+      list-style: none;
+    }
+
+    .social-handles li {
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .social-handles i {
+      font-style: normal;
+      font-weight: 600;
+      color: var(--accent);
+      width: 80px;
+    }
+
+    .phone-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .phone-item span {
+      color: var(--accent);
+      font-weight: 600;
+      width: 70px;
+    }
+
+    .whatsapp-link {
+      background: #25D366;
+      color: white !important;
+      padding: 2px 8px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-left: 8px;
+    }
+
+    .footer-copyright {
+      text-align: center;
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid #1a2b3c;
+      color: var(--footer-text);
+    }
+
+    /* back to top */
+    .back-to-top {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 50px;
+      height: 50px;
+      background: var(--accent);
+      color: white;
+      border: none;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      transition: var(--transition);
+      z-index: 1000;
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .back-to-top:hover {
+      background: var(--accent-dark);
+      color: white;
+      transform: translateY(-5px);
+    }
+
+    /* ===== EXTRA FRIENDLY FEATURE: floating WhatsApp button ===== */
+    .floating-wa {
+      position: fixed;
+      bottom: 100px;
+      right: 30px;
+      background: #25D366;
+      color: white;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
+      z-index: 1050;
+      transition: var(--transition);
+      border: 3px solid white;
+      text-decoration: none;
+    }
+
+    .floating-wa:hover {
+      transform: scale(1.1) rotate(5deg);
+      background: #20b859;
+      box-shadow: 0 12px 28px rgba(37, 211, 102, 0.6);
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -40px;
+      left: 0;
+      background: var(--accent);
+      color: white;
+      padding: 8px 16px;
+      z-index: 9999;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .skip-link:focus {
+      top: 0;
+    }
+
+    @media (max-width: 768px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-content h1 {
+        font-size: 42px;
+      }
+
+      .page-header h1 {
+        font-size: 2.2rem;
+      }
+
+      .section-title {
+        font-size: 2rem;
+      }
+
+      .leaders-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+  <title>TrueCare Newday Center · Home</title>
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/254720525984" target="_blank" class="floating-wa" aria-label="Chat with us on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <!-- Sidebar (mobile) -->
+  <div class="sidebar" id="sidebar" aria-label="Mobile navigation menu">
+    <button class="sidebar-close" id="sidebarClose" aria-label="Close navigation menu"><i
+        class="bi bi-x-lg"></i></button>
+    <div class="sidebar-header">
+      <h3>Quick Navigation</h3>
+    </div>
+    <div class="sidebar-content">
+      <div class="sidebar-section">
+        <h5 class="sidebar-section-title"><i class="bi bi-house-door"></i> Main Menu</h5>
+        <ul class="sidebar-menu">
+          <li><a href="index.html" class="sidebar-link"><i class="bi bi-house"></i> Home</a></li>
+          <li><a href="about.html" class="sidebar-link"><i class="bi bi-info-circle"></i> About Us</a></li>
+          <li><a href="programs.html" class="sidebar-link"><i class="bi bi-briefcase"></i> Our Programs</a></li>
+          <li><a href="gallery.html" class="sidebar-link"><i class="bi bi-images"></i> Gallery</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-section">
+        <h5 class="sidebar-section-title"><i class="bi bi-star"></i> Get Involved</h5>
+        <ul class="sidebar-menu">
+          <li><a href="get-involved.html" class="sidebar-link"><i class="bi bi-hand-thumbs-up"></i> Get Involved</a>
+          </li>
+          <li><a href="volunteer.html" class="sidebar-link"><i class="bi bi-people"></i> Volunteer</a></li>
+          <li><a href="donate.html" class="sidebar-link"><i class="bi bi-heart"></i> Donate</a></li>
+          <li><a href="contact.html" class="sidebar-link"><i class="bi bi-envelope"></i> Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <button class="sidebar-toggle" id="sidebarToggle" aria-label="Open navigation menu"><i
+      class="bi bi-list"></i></button>
+
+  <!-- Navbar – deep navy -->
+  <nav class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="Images/Banner1.jpg" alt="TrueCare logo" class="navbar-logo" loading="lazy"
+          onerror="this.src='https://placehold.co/200x200/0a1f44/white?text=TC';">
+        <span class="brand-text">TrueCare Newday Center</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"><span
+          class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="programsDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Programs</a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="programsDropdown">
+              <li><a class="dropdown-item" href="programs.html#education">Education</a></li>
+              <li><a class="dropdown-item" href="programs.html#health">Health & Wellness</a></li>
+              <li><a class="dropdown-item" href="programs.html#community">Community Support</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="get-involved.html">Get Involved</a></li>
+          <li class="nav-item"><a class="nav-link" href="volunteer.html">Volunteer</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-2 d-lg-block d-none">
+            <a class="btn btn-donate-nav btn-sm" href="donate.html" role="button">Donate Now</a>
+          </li>
+          <li class="nav-item dropdown ms-2">
+            <a class="nav-link dropdown-toggle" href="#" id="flagsDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              <span class="flag-emoji">🌐 Eng</span>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="flagsDropdown">
+              <li><a class="dropdown-item flag-item" href="#" data-lang="en">🇬🇧 English</a></li>
+              <li><a class="dropdown-item flag-item" href="#" data-lang="sw">🇰🇪 Kiswahili</a></li>
+              <li><a class="dropdown-item flag-item" href="#" data-lang="fr">🇫🇷 Français</a></li>
+              <li><a class="dropdown-item flag-item" href="#" data-lang="so">🇸🇴 Somali</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <!-- Page Header with fading background image -->
+    <section class="page-header">
+      <div class="container">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Welcome</li>
+          </ol>
+        </nav>
+        <h1>Hope & strength for young mothers</h1>
+        <p class="lead">TrueCare provides a safe, judgment-free space where pregnant teens and young mothers receive
+          healthcare, education, and emotional support.</p>
+      </div>
+    </section>
+
+    <!-- Hero section -->
+    <section class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1>Building <span>brighter futures</span> together</h1>
+          <p class="hero-subheadline">Founded in 2022 by Walter Otieno & Ivy Muriithi · serving since 2023</p>
+          <a href="about.html" class="hero-cta">Discover our story →</a>
+        </div>
+        <div class="hero-image">
+          <img src="Images/Introduction Banner.jpg" alt="Young mother and child">
+        </div>
+      </div>
+    </section>
+
+    <!-- Why / Mission -->
+    <section class="why-section">
+      <div class="container">
+        <h2 class="section-title">Why TrueCare exists</h2>
+        <div class="problem-solution">
+          <div class="problem-box">
+            <h3>The reality</h3>
+            <p>Thousands of adolescent girls face pregnancy alone — stigma, school dropout, and lack of prenatal care
+              trap them in poverty. In our community, 7 out of 10 teen mothers never return to school.</p>
+          </div>
+          <div class="solution-box">
+            <h3>Our response</h3>
+            <p>TrueCare wraps each young mother in a circle of care: free clinics, parenting classes, mental health
+              support, and education scholarships so she can thrive.</p>
+          </div>
+        </div>
+        <div class="pillars">
+          <div class="pillar-item">
+            <div class="pillar-icon">🤰</div>
+            <h3>Prenatal & postnatal</h3>
+            <p>Regular check‑ups, nutrition advice, safe delivery planning.</p>
+          </div>
+          <div class="pillar-item">
+            <div class="pillar-icon">👩‍👧</div>
+            <h3>Parenting skills</h3>
+            <p>Workshops on childcare, bonding, early childhood development.</p>
+          </div>
+          <div class="pillar-item">
+            <div class="pillar-icon">🎓</div>
+            <h3>Education & empowerment</h3>
+            <p>Scholarships, catch‑up classes, vocational training.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact stats -->
+    <section class="impact-section">
+      <div class="container">
+        <h2 class="section-title">Our impact</h2>
+        <p class="section-subtitle" style="color:var(--accent-light);">since 2023</p>
+        <div class="impact-grid">
+          <div class="impact-item">
+            <div class="impact-number">340+</div>
+            <div class="impact-label">teen mothers supported</div>
+          </div>
+          <div class="impact-item">
+            <div class="impact-number">70+</div>
+            <div class="impact-label">healthy babies</div>
+          </div>
+          <div class="impact-item">
+            <div class="impact-number">92%</div>
+            <div class="impact-label">return to school / training / empowered</div>
+          </div>
+        </div>
+        <div class="testimonials">
+          <div class="testimonial-card">
+            <p class="testimonial-text">"I was 16, scared and alone. TrueCare gave me medical care and helped me finish
+              high school."</p>
+            <div class="testimonial-author">
+              <div class="author-image"><img src="https://placehold.co/50x50/0a1f44/white?text=E" alt="Esther"></div>
+              <div><strong>Esther, 18</strong>
+                <p style="opacity:0.9;">mother of 1-year-old</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <p class="testimonial-text">"The parenting classes taught me how to connect with my baby. I also received a
+              sewing machine — now I earn an income."</p>
+            <div class="testimonial-author">
+              <div class="author-image"><img src="https://placehold.co/50x50/0a1f44/white?text=A" alt="Amina"></div>
+              <div><strong>Amina, 19</strong>
+                <p style="opacity:0.9;">vocational graduate</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership -->
+    <section class="leadership-section" style="padding:80px 0; background:var(--primary-soft);">
+      <div class="container">
+        <h2 class="section-title">Meet our leadership</h2>
+        <div class="leaders-grid">
+          <!-- Walter Otieno -->
+          <div class="leader-card">
+            <div class="leader-img"><img src="Images/Daddy.jpg" alt="Walter Otieno"></div>
+            <div class="leader-name">Walter Otieno</div>
+            <div class="leader-title">Head of Organisation · Co‑founder</div>
+            <div class="leader-desc">Over 15 years in community health, ensuring every program reaches the most
+              vulnerable teens.</div>
+          </div>
+
+          <!-- Ivy Muriithi -->
+          <div class="leader-card">
+            <div class="leader-img"><img src="Images/Mum.jpg" alt="Ivy Muriithi"></div>
+            <div class="leader-name">Ivy Muriithi</div>
+            <div class="leader-title">Founder & Program Director</div>
+            <div class="leader-desc">A former teen mother herself, Ivy designs holistic education & empowerment
+              programs.</div>
+          </div>
+
+          <!-- Ann Wawira -->
+          <div class="leader-card">
+            <div class="leader-img"><img src="https://placehold.co/200x200/0a1f44/ff6f61?text=Ann" alt="Ann Wawira">
+            </div>
+            <div class="leader-name">Ann Wawira</div>
+            <div class="leader-title">Treasurer</div>
+            <div class="leader-desc">With a background in finance, Ann ensures every donation is used transparently and
+              effectively.</div>
+          </div>
+
+          <!-- Sharon Akinyi -->
+          <div class="leader-card">
+            <div class="leader-img"><img src="https://placehold.co/200x200/0a1f44/ff6f61?text=Sharon"
+                alt="Sharon Akinyi"></div>
+            <div class="leader-name">Sharon Akinyi</div>
+            <div class="leader-title">Social Worker</div>
+            <div class="leader-desc">Sharon provides one-on-one counseling and connects young mothers with essential
+              community resources.</div>
+          </div>
+
+          <!-- Miriam -->
+          <div class="leader-card">
+            <div class="leader-img"><img src="https://placehold.co/200x200/0a1f44/ff6f61?text=Miriam" alt="Miriam">
+            </div>
+            <div class="leader-name">Miriam</div>
+            <div class="leader-title">Matron</div>
+            <div class="leader-desc">Miriam runs the residential shelter, creating a safe, nurturing home environment
+              for mothers and babies.</div>
+          </div>
+
+          <!-- Susan -->
+          <div class="leader-card">
+            <div class="leader-img"><img src="https://placehold.co/200x200/0a1f44/ff6f61?text=Susan" alt="Susan"></div>
+            <div class="leader-name">Susan</div>
+            <div class="leader-title">Program Manager</div>
+            <div class="leader-desc">Susan coordinates all educational and vocational training programs, ensuring
+              quality and impact.</div>
+          </div>
+
+          <!-- Bradley -->
+          <div class="leader-card">
+            <div class="leader-img"><img src="https://placehold.co/200x200/0a1f44/ff6f61?text=Bradley" alt="Bradley">
+            </div>
+            <div class="leader-name">Bradley</div>
+            <div class="leader-title">Outreach Coordinator</div>
+            <div class="leader-desc">Bradley leads community engagement and mobilizes local support for teen mothers.
+            </div>
+          </div>
+
+          <!-- King Son -->
+          <div class="leader-card">
+            <div class="leader-img"><img src="Images/King.jpg" alt="King Son"></div>
+            <div class="leader-name">King Son</div>
+            <div class="leader-title">Youth Ambassador</div>
+            <div class="leader-desc">King Son advocates for young fathers and works to break the cycle of stigma.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Story Section – in a perfect hovering container -->
+    <section class="story-section">
+      <div class="container">
+        <div class="story-container" data-aos="fade-up">
+          <div class="story-grid">
+            <div class="story-content">
+              <h2>Executive Director "Ivy": <span>Turning Trauma</span> into Triumph</h2>
+              <p class="lead">In 2022, Walter Otieno and Ivy Muriithi shared an ambitious dream: to create a haven for
+                teen mothers who had nowhere else to turn.</p>
+              <p>With little more than passion and a small room in Kabiria, they began meeting with a handful of young
+                mothers, offering counseling and basic supplies. Word spread quickly, and by early 2023, TrueCare Newday
+                Center officially opened its doors – providing not just emotional support, but also prenatal care,
+                parenting classes, and a pathway back to education.</p>
+              <p>Today, we’ve grown into a comprehensive support center, but our roots remain the same: every girl who
+                walks through our doors is met with the same love and determination that started it all. From that
+                humble beginning, we’ve built a community of hope – and we’re just getting started.</p>
+              <!-- Milestone timeline -->
+              <div class="milestone-timeline">
+                <div class="milestone-item">
+                  <div class="milestone-year">2022</div>
+                  <div class="milestone-desc">Founded with a vision</div>
+                </div>
+                <div class="milestone-item">
+                  <div class="milestone-year">2023</div>
+                  <div class="milestone-desc">First services began</div>
+                </div>
+                <div class="milestone-item">
+                  <div class="milestone-year">2024</div>
+                  <div class="milestone-desc">Expanded to 20 beds</div>
+                </div>
+                <div class="milestone-item">
+                  <div class="milestone-year">2025</div>
+                  <div class="milestone-desc">Teen Mom's Rescue & Intake</div>
+                </div>
+                <div class="milestone-item">
+                  <div class="milestone-year">2026</div>
+                  <div class="milestone-desc">New facilities and expanded services</div>
+                </div>
+              </div>
+            </div>
+            <div class="story-image">
+              <img src="Images/PERFECT Picture in Intro Of Mum And Miss Africa with the Visitors.jpg"
+                alt="TrueCare's humble beginnings">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs teaser -->
+    <section class="programs-section">
+      <div class="container">
+        <h2 class="section-title">Our programs</h2>
+        <div class="programs-grid">
+          <div class="program-card">
+            <div class="program-image"><img src="https://placehold.co/400x200/ff6f61/white?text=Healthy+Moms"
+                alt="clinic"></div>
+            <div class="program-content">
+              <h3>Healthy Moms, Healthy Babies</h3>
+              <p>Free prenatal checkups, supplements, birth planning.</p><a href="programs.html#health"
+                class="program-link">Learn more →</a>
+            </div>
+          </div>
+          <div class="program-card">
+            <div class="program-image"><img src="https://placehold.co/400x200/0a1f44/white?text=Education"
+                alt="classroom"></div>
+            <div class="program-content">
+              <h3>Second Chance Education</h3>
+              <p>Scholarships, tutoring, and childcare so mums can finish school.</p><a href="programs.html#education"
+                class="program-link">Learn more →</a>
+            </div>
+          </div>
+          <div class="program-card">
+            <div class="program-image"><img src="https://placehold.co/400x200/ff6f61/white?text=Support+Circle"
+                alt="workshop"></div>
+            <div class="program-content">
+              <h3>Young Mothers' Circle</h3>
+              <p>Peer support groups, counseling, life skills workshops.</p><a href="programs.html#community"
+                class="program-link">Learn more →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get involved -->
+    <section class="involved-section">
+      <div class="container">
+        <h2 class="section-title">Get involved</h2>
+        <div class="action-grid">
+          <div class="action-card">
+            <div class="action-icon">❤️</div>
+            <h3>Sponsor a teen mother</h3>
+            <p>Cover medical costs, school fees, or baby supplies.</p><a href="donate.html" class="program-link">Give
+              now →</a>
+          </div>
+          <div class="action-card">
+            <div class="action-icon">🤝</div>
+            <h3>Become a mentor</h3>
+            <p>Guide a young mother through weekly visits or online chats.</p><a href="volunteer.html"
+              class="program-link">Join us →</a>
+          </div>
+          <div class="action-card">
+            <div class="action-icon">📢</div>
+            <h3>Advocate</h3>
+            <p>Speak up for policies that keep teen mothers in school.</p><a href="get-involved.html"
+              class="program-link">Take action →</a>
+          </div>
+        </div>
+        <div class="newsletter-box">
+          <h3>Stories of hope</h3>
+          <p>Monthly updates straight from our community.</p>
+          <form class="newsletter-form" id="newsletter"><input type="email" placeholder="your@email.com"
+              class="newsletter-input"><button type="submit" class="newsletter-button">Subscribe</button></form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LATEST NEWS & UPCOMING EVENTS ===== -->
+    <section class="news-events-section" style="padding:80px 0; background:white;">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-down">Latest News & Upcoming Events</h2>
+        <div class="row g-5">
+          <!-- Blog column -->
+          <div class="col-lg-6" data-aos="fade-right">
+            <h3 class="mb-4" style="color: var(--primary); border-left: 5px solid var(--accent); padding-left: 15px;">
+              From Our Blog</h3>
+            <div class="blog-list">
+              <!-- Blog card 1 -->
+              <div class="blog-card mb-4">
+                <div class="blog-image"><img src="https://placehold.co/400x200/0a1f44/white?text=Parenting+Annex"
+                    alt="blog"></div>
+                <div class="blog-content">
+                  <div class="blog-date">Feb 20, 2026</div>
+                  <h3 class="blog-title">New parenting annex opens – thanks to local partners</h3>
+                  <p>A new space for young mothers to learn and bond.</p>
+                  <a href="#" class="program-link">Read more →</a>
+                </div>
+              </div>
+              <!-- Blog card 2 -->
+              <div class="blog-card mb-4">
+                <div class="blog-image"><img src="https://placehold.co/400x200/ff6f61/white?text=Ivy+at+Summit"
+                    alt="blog"></div>
+                <div class="blog-content">
+                  <div class="blog-date">Jan 28, 2026</div>
+                  <h3 class="blog-title">Ivy Muriithi speaks at global girls' summit</h3>
+                  <p>Our founder shares TrueCare's model on an international stage.</p>
+                  <a href="#" class="program-link">Read more →</a>
+                </div>
+              </div>
+              <!-- Blog card 3 -->
+              <div class="blog-card mb-4">
+                <div class="blog-image"><img src="https://placehold.co/400x200/0a1f44/white?text=Impact+Report"
+                    alt="blog"></div>
+                <div class="blog-content">
+                  <div class="blog-date">Jan 10, 2026</div>
+                  <h3 class="blog-title">2025 impact report: 340 young mothers served</h3>
+                  <p>Highlights from our most impactful year yet.</p>
+                  <a href="#" class="program-link">Read more →</a>
+                </div>
+              </div>
+            </div>
+            <div class="mt-4 text-start">
+              <a href="blog.html" class="btn btn-donate-nav" style="padding: 10px 30px;">View all posts →</a>
+            </div>
+          </div>
+          <!-- Events column -->
+          <div class="col-lg-6" data-aos="fade-left">
+            <h3 class="mb-4" style="color: var(--primary); border-left: 5px solid var(--accent); padding-left: 15px;">
+              Upcoming Events</h3>
+            <div class="events-list">
+              <!-- Event 1 -->
+              <div class="event-card">
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">
+                  <span class="event-date-badge">📅 May 10, 2026</span>
+                  <span class="event-time">⏰ 10:00 AM – 2:00 PM</span>
+                </div>
+                <h4 class="event-title">Mother's Day Celebration</h4>
+                <p class="event-description">Join us for a special day honoring all mothers. There will be games, food,
+                  and community bonding. Open to all.</p>
+                <a href="#" class="program-link" style="font-size: 0.95rem;">Learn more & RSVP →</a>
+              </div>
+              <!-- Event 2 -->
+              <div class="event-card">
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">
+                  <span class="event-date-badge">📅 June 5, 2026</span>
+                  <span class="event-time">⏰ 8:00 AM – 12:00 PM</span>
+                </div>
+                <h4 class="event-title">Annual Fundraising Walk</h4>
+                <p class="event-description">Walk with us through Kabiria to raise funds for teen mothers' education.
+                  Registration includes a T‑shirt and breakfast.</p>
+                <a href="#" class="program-link" style="font-size: 0.95rem;">Register to walk →</a>
+              </div>
+              <!-- Event 3 -->
+              <div class="event-card">
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">
+                  <span class="event-date-badge">📅 July 20, 2026</span>
+                  <span class="event-time">⏰ 2:00 PM – 4:30 PM</span>
+                </div>
+                <h4 class="event-title">Parenting Workshop: Infant Nutrition</h4>
+                <p class="event-description">Learn about breastfeeding, weaning, and affordable healthy meals. Led by
+                  our nurse Miriam. Free for enrolled moms.</p>
+                <a href="#" class="program-link" style="font-size: 0.95rem;">Sign up →</a>
+              </div>
+              <!-- Event 4 -->
+              <div class="event-card">
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">
+                  <span class="event-date-badge">📅 August 12, 2026</span>
+                  <span class="event-time">⏰ 9:00 AM – 1:00 PM</span>
+                </div>
+                <h4 class="event-title">Back‑to‑School Drive</h4>
+                <p class="event-description">Help us distribute uniforms, books, and bags to young mothers returning to
+                  school. Donations welcome.</p>
+                <a href="#" class="program-link" style="font-size: 0.95rem;">Donate supplies →</a>
+              </div>
+            </div>
+            <div class="mt-4 text-start">
+              <a href="events.html" class="btn btn-donate-nav" style="padding: 10px 30px;">View all events →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PARTNERS SECTION ===== -->
+    <section class="partners-section">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-down">Our Partners & Supporters</h2>
+        <p class="text-center" data-aos="fade-up">We are grateful to collaborate with organizations that share our
+          vision.</p>
+        <div class="partners-grid" data-aos="fade-up" data-aos-delay="100">
+          <div class="partner-item"><img src="Images/patner.png" alt="Partner 1"></div>
+          <div class="partner-item"><img src="Images/patner1.png" alt="Partner 2"></div>
+          <div class="partner-item"><img src="Images/patner3.png" alt="Partner 3"></div>
+          <div class="partner-item"><img src="Images/UN.png" alt="Partner 4"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- UNIFIED FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row gy-5">
+        <div class="col-md-4 footer-section">
+          <h5>About TrueCare</h5>
+          <p>TrueCare Newday Center supports vulnerable teen mothers and expectant teens in Kabiria, Nairobi, through
+            shelter, education, and healthcare.</p>
+        </div>
+        <div class="col-md-4 footer-section footer-links">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Our Programs</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="get-involved.html">Get Involved</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="donate.html">Donate</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 footer-section">
+          <h5>Reach out</h5>
+          <ul class="list-unstyled">
+            <li>Kabiria, Nairobi, Kenya</li>
+            <li class="phone-item"><span>📞 Call</span> <a href="tel:+254720525984">+254 720 525 984</a> <a
+                href="https://wa.me/254720525984" target="_blank" class="whatsapp-link">WhatsApp</a></li>
+            <li class="phone-item"><span>📞 Call</span> <a href="tel:+254702556255">+254 702 556 255</a> <a
+                href="https://wa.me/254702556255" target="_blank" class="whatsapp-link">WhatsApp</a></li>
+            <li>✉️ <a href="mailto:info@truecarenewday.org">info@truecarenewday.org</a></li>
+          </ul>
+          <h5 class="mt-4">Follow us</h5>
+          <ul class="social-handles">
+            <li><i>IG:</i> <a href="https://instagram.com/truecare.newday" target="_blank">truecare.newday</a></li>
+            <li><i>FB:</i> <a href="https://facebook.com/truecarenewdaycenter" target="_blank">truecare newday
+                center</a></li>
+            <li><i>X:</i> <a href="https://twitter.com/trucareNewday" target="_blank">trucare Newday</a></li>
+            <li><i>LinkedIn:</i> <a href="https://linkedin.com/company/truecare-newday" target="_blank">truecare
+                newday</a></li>
+            <li><i>TikTok:</i> <a href="https://tiktok.com/@truecare.center" target="_blank">truecare center</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-copyright">
+        <p>© 2026 TrueCare Newday Center. All rights reserved. | Registered non-profit in Kenya</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ once: true, duration: 800 });
+    const sidebar = document.getElementById('sidebar'), toggleBtn = document.getElementById('sidebarToggle'), closeBtn = document.getElementById('sidebarClose');
+    if (toggleBtn) toggleBtn.addEventListener('click', () => sidebar.classList.add('active'));
+    if (closeBtn) closeBtn.addEventListener('click', () => sidebar.classList.remove('active'));
+    document.addEventListener('click', (e) => { if (sidebar && sidebar.classList.contains('active') && !sidebar.contains(e.target) && !toggleBtn.contains(e.target)) sidebar.classList.remove('active'); });
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => { if (window.scrollY > 300) backToTop.classList.add('visible'); else backToTop.classList.remove('visible'); });
+    backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    document.querySelectorAll('.flag-item').forEach(item => { item.addEventListener('click', function (e) { e.preventDefault(); const lang = this.dataset.lang; const flagSpan = document.querySelector('.flag-emoji'); if (flagSpan) { let display = '🌐 Eng'; if (lang === 'sw') display = '🇰🇪 Sw'; else if (lang === 'fr') display = '🇫🇷 Fr'; else if (lang === 'so') display = '🇸🇴 So'; flagSpan.innerText = display; } }); });
+    document.getElementById('newsletter')?.addEventListener('submit', (e) => { e.preventDefault(); alert('Thank you for subscribing!'); });
+  </script>
+</body>
+
+</html>
